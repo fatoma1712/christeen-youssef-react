@@ -3,7 +3,7 @@ import type { SocialLink } from '@/types';
 export const socialLinks: SocialLink[] = [
   {
     platform: 'Facebook',
-    url: 'https://www.facebook.com/Christeen.m.Youssef?mibextid=LQQJ4d'
+    url: 'https://www.facebook.com/share/1KzWnyeK9K/'
   },
   {
     platform: 'LinkedIn',
